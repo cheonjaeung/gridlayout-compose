@@ -5,14 +5,12 @@ hide:
 
 # GridLayout for Compose
 
-!!! warning "GridLayout for Compose is in maintenance mode."
+!!! warning "GridLayout for Compose is deprecated."
 
-    Compose 1.11 introduced an official non-lazy grid layout as an experimental API.
-    As a result, this library has entered maintenance mode, and no longer adds new features.
+    Compose 1.11 introduced an official non-lazy grid layout, and it became stable API in 1.13 version.
+    As a result, this library has been deprecated, and is no longer maintained.
 
-    But it is not deprecated until the official APIs become stable, and bug fixes and compatibility updates will continue.
-
-    [Read the full announcement on the blog](https://cheonjaeung.com/posts/gridlayout-compose-is-entering-maintenance-mode/).
+    [Read the migration guide](migration.md).
 
 ![overview-examples](images/grid-overview-examples.png)
 
